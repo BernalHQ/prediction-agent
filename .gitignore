@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Hardhat artifacts and cache
+artifacts/
+cache/
+typechain-types/
+
+# Coverage
+coverage/
+coverage.json
+
+# Ignition deployments (keep modules, ignore deployment results)
+ignition/deployments/
+
+# Environment variables
+.env
+.env.local
+
+# Keystore
+keystore/
+
+# OS
+.DS_Store

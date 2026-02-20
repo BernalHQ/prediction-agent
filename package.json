@@ -1,0 +1,21 @@
+{
+  "name": "prediction-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "node": "hardhat node"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox-mocha-ethers": "^3.0.2",
+    "chai": "^5.3.3",
+    "ethers": "^6.16.0",
+    "hardhat": "^3.1.9",
+    "mocha": "^11.7.5"
+  }
+}
